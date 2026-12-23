@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23 12:09 IST",
+ "generated_at": "2026-12-23 21:09 IST",
  "properties": {
   "Chakrata": {
    "date": "2026-11-17",
@@ -261,41 +261,41 @@
    "b_sold": 0.0
   },
   "Ranchi": {
-   "date": "2026-12-21",
-   "room": 1489074.24,
-   "day_room": 55793.32,
-   "b_room": 1474200.0,
+   "date": "2026-12-22",
+   "room": 1552442.49,
+   "day_room": 63368.25,
+   "b_room": 1544400.0,
    "ird": 0.0,
    "day_ird": 0.0,
-   "restaurant": 177522.5,
-   "day_restaurant": 6847.0,
-   "plans": 121700.0,
-   "day_plans": 4000.0,
+   "restaurant": 185466.38,
+   "day_restaurant": 7943.88,
+   "plans": 125950.0,
+   "day_plans": 4250.0,
    "bar": 0.0,
    "day_bar": 0.0,
    "banquet": 0.0,
    "day_banquet": 0.0,
    "venue": 0.0,
    "day_venue": 0.0,
-   "fnb": 299222.5,
-   "day_fnb": 10847.0,
-   "b_fnb": 414855.0,
+   "fnb": 311416.38,
+   "day_fnb": 12193.88,
+   "b_fnb": 434610.0,
    "other": 2585.0,
    "day_other": 0.0,
    "b_other": 0.0,
-   "total": 1790881.74,
-   "day_total": 66640.32,
-   "b_total": 1889055.0,
-   "avail": 840.0,
+   "total": 1866443.87,
+   "day_total": 75562.13,
+   "b_total": 1979010.0,
+   "avail": 880.0,
    "day_avail": 40.0,
-   "b_avail": 840.0,
+   "b_avail": 880.0,
    "comp": 0.0,
    "day_comp": 0.0,
-   "ooo": 23.0,
+   "ooo": 24.0,
    "day_ooo": 1.0,
-   "sold": 515.0,
-   "day_sold": 17.0,
-   "b_sold": 546.0
+   "sold": 534.0,
+   "day_sold": 19.0,
+   "b_sold": 572.0
   }
  },
  "report_dates": {
@@ -306,6 +306,6 @@
   "Gurugram": "2026-12-22",
   "Haldwani": "2026-12-22",
   "Pine Corbett": "2026-11-30",
-  "Ranchi": "2026-12-21"
+  "Ranchi": "2026-12-22"
  }
 }
