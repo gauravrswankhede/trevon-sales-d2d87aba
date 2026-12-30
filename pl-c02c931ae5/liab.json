@@ -1,0 +1,449 @@
+{
+ "generated_at": "2026-12-30 14:22 IST",
+ "source": "Total Liabilities.xls",
+ "units": [
+  {
+   "unit": "Gurugram",
+   "label": "Gurgaon",
+   "salary": 0.0,
+   "lease": 1148899.0,
+   "vendors": {
+    "2026-09": 466733.0,
+    "2026-10": 31071.0,
+    "2026-11": 11215.0,
+    "2026-12": 0.0
+   },
+   "sheet_total": 1657918.0,
+   "vendor_total": 509019.0,
+   "total": 1657918.0,
+   "statutory": 0,
+   "top": [],
+   "detail_lines": 0
+  },
+  {
+   "unit": "Haldwani",
+   "label": "Haldwani",
+   "salary": 530000.0,
+   "lease": 640000.0,
+   "vendors": {
+    "2026-09": 20595.0,
+    "2026-10": 18552.0,
+    "2026-11": 777928.0,
+    "2026-12": 522982.0
+   },
+   "sheet_total": 2510057.0,
+   "vendor_total": 1340057.0,
+   "total": 2510057.0,
+   "statutory": 160293.0,
+   "top": [
+    {
+     "item": "Karan Grocery(M.M.Sales)",
+     "amount": 299077.0
+    },
+    {
+     "item": "Satyam Traders",
+     "amount": 199435.0
+    },
+    {
+     "item": "RADHE  VEGETABLES",
+     "amount": 186153.0
+    },
+    {
+     "item": "AVEN DRINKS",
+     "amount": 72474.0
+    },
+    {
+     "item": "Sharma Haldwani GAS",
+     "amount": 69534.0
+    },
+    {
+     "item": "Plebeian and Compliances Management Pvt.Ltd.",
+     "amount": 66369.0
+    },
+    {
+     "item": "Pushkalp Enterprises",
+     "amount": 45777.0
+    },
+    {
+     "item": "Mahadev Enterprises",
+     "amount": 38251.0
+    }
+   ],
+   "detail_lines": 25
+  },
+  {
+   "unit": "Ranchi",
+   "label": "Ranchi",
+   "salary": 630000.0,
+   "lease": 600000.0,
+   "vendors": {
+    "2026-09": 0.0,
+    "2026-10": 74288.0,
+    "2026-11": 379310.19,
+    "2026-12": 278071.5
+   },
+   "sheet_total": 1882694.69,
+   "added_back": 78975.0,
+   "vendor_total": 731669.69,
+   "total": 1961669.69,
+   "statutory": 158975.0,
+   "top": [
+    {
+     "item": "M/s Jain Foods (GROCERY)- OCT+NOV",
+     "amount": 246694.0
+    },
+    {
+     "item": "Sai Indane Gramin Vitrak(LPG GAS)",
+     "amount": 74750.0
+    },
+    {
+     "item": "Tirupati Vegetable Supplier(VEGETABLE)",
+     "amount": 40915.0
+    },
+    {
+     "item": "Puresh Daily Foods Private Limited (DAIRY)",
+     "amount": 40453.0
+    },
+    {
+     "item": "M/s Classic India (SOFT DRINKS & WATER)",
+     "amount": 24325.0
+    },
+    {
+     "item": "Saafner Dry-clean, (Well being services)",
+     "amount": 20897.18
+    },
+    {
+     "item": "Expedia Commission pending",
+     "amount": 20401.75
+    },
+    {
+     "item": "Plebeian and compliance management",
+     "amount": 18236.0
+    }
+   ],
+   "detail_lines": 20
+  },
+  {
+   "unit": "Gwalior (opex)",
+   "label": "Gwalior Opex",
+   "salary": 0.0,
+   "lease": 0.0,
+   "vendors": {
+    "2026-11": 1287691.0
+   },
+   "sheet_total": 1287691.0,
+   "vendor_total": 1287691.0,
+   "total": 1287691.0,
+   "statutory": 0,
+   "top": [],
+   "detail_lines": 0
+  },
+  {
+   "unit": "Gwalior",
+   "label": "Gwalior",
+   "salary": 280000.0,
+   "lease": 200000.0,
+   "vendors": {
+    "2026-11": 198909.0,
+    "2026-12": 141880.0
+   },
+   "sheet_total": 820789.0,
+   "vendor_total": 340789.0,
+   "total": 820789.0,
+   "statutory": 66851.0,
+   "top": [
+    {
+     "item": "PRAGATI TREDERS - GROCERY",
+     "amount": 107928.0
+    },
+    {
+     "item": "KANCHA CHEENA FOOD PVT LTD",
+     "amount": 30624.0
+    },
+    {
+     "item": "LOKESH - AUDIO VISUAL",
+     "amount": 25500.0
+    },
+    {
+     "item": "NEW PYUNJAB DAIRY",
+     "amount": 22320.0
+    },
+    {
+     "item": "MD IKRAM",
+     "amount": 13403.0
+    },
+    {
+     "item": "PRINCE GAS",
+     "amount": 12356.0
+    },
+    {
+     "item": "ABRAS KURAISHI",
+     "amount": 11960.0
+    },
+    {
+     "item": "NAMAN FLEX",
+     "amount": 8648.0
+    }
+   ],
+   "detail_lines": 16
+  },
+  {
+   "unit": "Delhi",
+   "label": "Delhi",
+   "salary": 168300.0,
+   "lease": 0.0,
+   "vendors": {
+    "2026-09": 130666.0,
+    "2026-10": 51069.0,
+    "2026-11": 176117.0,
+    "2026-12": 185170.0
+   },
+   "sheet_total": 711322.0,
+   "vendor_total": 543022.0,
+   "total": 711322.0,
+   "statutory": 160609.0,
+   "top": [
+    {
+     "item": "Elecricity Bill (Provisional)",
+     "amount": 60000.0
+    },
+    {
+     "item": "Signage & Board Expense",
+     "amount": 53100.0
+    },
+    {
+     "item": "Laundry Bill (Nov & Dec-Provisional)",
+     "amount": 35685.0
+    },
+    {
+     "item": "Orient Computers",
+     "amount": 32781.0
+    },
+    {
+     "item": "SMC",
+     "amount": 32400.0
+    },
+    {
+     "item": "Tech Trail Travels (Nov & Dec)",
+     "amount": 28500.0
+    },
+    {
+     "item": "Jackson",
+     "amount": 24642.0
+    },
+    {
+     "item": "R.P Enterprises",
+     "amount": 14868.0
+    }
+   ],
+   "detail_lines": 26
+  },
+  {
+   "unit": "Corporate",
+   "label": "Corporate",
+   "salary": 1852264.0,
+   "lease": 0.0,
+   "vendors": {
+    "2026-12": 2410349.0
+   },
+   "sheet_total": 4262613.0,
+   "vendor_total": 2410349.0,
+   "total": 4262613.0,
+   "statutory": 170880.0,
+   "top": [
+    {
+     "item": "Salary",
+     "amount": 1603155.0
+    },
+    {
+     "item": "PACMAN - Security Deposit",
+     "amount": 1461500.0
+    },
+    {
+     "item": "SVE Hardware",
+     "amount": 307782.0
+    },
+    {
+     "item": "Daksh",
+     "amount": 275312.0
+    },
+    {
+     "item": "FNF",
+     "amount": 249109.0
+    },
+    {
+     "item": "Fullscoop",
+     "amount": 77760.0
+    },
+    {
+     "item": "Rachit Gumber",
+     "amount": 71100.0
+    },
+    {
+     "item": "Jackson Industries",
+     "amount": 46015.0
+    }
+   ],
+   "detail_lines": 9
+  }
+ ],
+ "total": 13212059.69,
+ "sheet_total": 13133084.69,
+ "top_creditors": [
+  {
+   "unit": "Corporate",
+   "item": "Salary",
+   "amount": 1603155.0,
+   "statutory": false
+  },
+  {
+   "unit": "Corporate",
+   "item": "PACMAN - Security Deposit",
+   "amount": 1461500.0,
+   "statutory": false
+  },
+  {
+   "unit": "Corporate",
+   "item": "SVE Hardware",
+   "amount": 307782.0,
+   "statutory": false
+  },
+  {
+   "unit": "Haldwani",
+   "item": "Karan Grocery(M.M.Sales)",
+   "amount": 299077.0,
+   "statutory": false
+  },
+  {
+   "unit": "Corporate",
+   "item": "Daksh",
+   "amount": 275312.0,
+   "statutory": false
+  },
+  {
+   "unit": "Corporate",
+   "item": "FNF",
+   "amount": 249109.0,
+   "statutory": false
+  },
+  {
+   "unit": "Ranchi",
+   "item": "M/s Jain Foods (GROCERY)- OCT+NOV",
+   "amount": 246694.0,
+   "statutory": false
+  },
+  {
+   "unit": "Haldwani",
+   "item": "Satyam Traders",
+   "amount": 199435.0,
+   "statutory": false
+  },
+  {
+   "unit": "Haldwani",
+   "item": "RADHE  VEGETABLES",
+   "amount": 186153.0,
+   "statutory": false
+  },
+  {
+   "unit": "Corporate",
+   "item": "TDS Liability",
+   "amount": 170880.0,
+   "statutory": true
+  },
+  {
+   "unit": "Haldwani",
+   "item": "EPF",
+   "amount": 137388.0,
+   "statutory": true
+  },
+  {
+   "unit": "Ranchi",
+   "item": "EPF",
+   "amount": 135690.0,
+   "statutory": true
+  },
+  {
+   "unit": "Gwalior",
+   "item": "PRAGATI TREDERS - GROCERY",
+   "amount": 107928.0,
+   "statutory": false
+  },
+  {
+   "unit": "Delhi",
+   "item": "PF",
+   "amount": 88732.0,
+   "statutory": true
+  },
+  {
+   "unit": "Corporate",
+   "item": "Fullscoop",
+   "amount": 77760.0,
+   "statutory": false
+  }
+ ],
+ "statutory_total": 717608.0,
+ "fixes": [
+  {
+   "unit": "Ranchi",
+   "item": "ESIC",
+   "month": "2026-11",
+   "amount": 11285.0
+  },
+  {
+   "unit": "Ranchi",
+   "item": "EPF",
+   "month": "2026-11",
+   "amount": 67690.0
+  }
+ ],
+ "row_total_mismatch": [
+  {
+   "unit": "Delhi",
+   "item": "Laundry Bill (Nov & Dec-Provisional)",
+   "months_sum": 35685.0,
+   "row_total": 34484.0
+  },
+  {
+   "unit": "Delhi",
+   "item": "TDS",
+   "months_sum": 5000.0,
+   "row_total": 15000.0
+  },
+  {
+   "unit": "Delhi",
+   "item": "GST (Provisional)",
+   "months_sum": 53205.0,
+   "row_total": 70000.0
+  },
+  {
+   "unit": "Delhi",
+   "item": "PF",
+   "months_sum": 88732.0,
+   "row_total": 43732.0
+  },
+  {
+   "unit": "Delhi",
+   "item": "ESIC",
+   "months_sum": 13672.0,
+   "row_total": 6672.0
+  },
+  {
+   "unit": "Delhi",
+   "item": "Water Bottle - Jar",
+   "months_sum": 10020.0,
+   "row_total": 10000.0
+  },
+  {
+   "unit": "Delhi",
+   "item": "Orient Computers",
+   "months_sum": 32781.0,
+   "row_total": 32763.0
+  },
+  {
+   "unit": "Delhi",
+   "item": "Water Bottle Payment",
+   "months_sum": 540.0,
+   "row_total": 40000.0
+  }
+ ]
+}

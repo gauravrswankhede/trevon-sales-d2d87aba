@@ -111,7 +111,7 @@ footer{color:var(--muted);font-size:12.5px}
     <p class="cap" id="pl-cap">From the Corporate P&amp;L 2026-27, in ₹ lakh.</p>
     <div class="legend" id="lg-pl"></div>
     <div class="plgrid" id="pl-cards"></div>
-    <div class="tw"><table id="pl-table"><thead><tr><th>Property</th><th>Revenue Apr–Oct</th><th>Expenditure Apr–Oct</th><th>Result Apr–Oct</th><th>Expenditure ÷ revenue</th><th id="pl-th-plan">Planned expenditure</th><th id="pl-th-so">Revenue so far</th><th>Costs covered so far</th><th>Month-end at current pace</th><th>vs planned expenditure</th></tr></thead><tbody></tbody></table></div>
+    <div class="tw"><table id="pl-table"><thead><tr><th>Property</th><th class="pl-ytd-h">Revenue, actual months</th><th class="pl-ytd-h">Expenditure, actual months</th><th class="pl-ytd-h">Result, actual months</th><th>Expenditure ÷ revenue</th><th id="pl-th-plan">Planned expenditure</th><th id="pl-th-so">Revenue so far</th><th>Costs covered so far</th><th>Month-end at current pace</th><th>vs planned expenditure</th></tr></thead><tbody></tbody></table></div>
   </section>
 
   <section>
@@ -362,6 +362,8 @@ function renderPL(P, month){
   const months = pl.months.concat(pl.f_months.slice(1));
   const cur = months.indexOf(month) >= 0 ? month : null;
   const lastAct = pl.months[pl.estimate_from-1], est = pl.months[pl.estimate_from];
+  const ytdLbl = mfmt(pl.months[0]).split(' ')[0].slice(0,3) + '–' + mfmt(lastAct).split(' ')[0].slice(0,3);
+  document.querySelectorAll('.pl-ytd-h').forEach((th,i) => th.textContent = ['Revenue ','Expenditure ','Result '][i] + ytdLbl);
   $('#pl-cap').textContent = 'From the Corporate P&L 2026-27, in ₹ lakh: ' + mfmt(pl.months[0]).split(' ')[0] + '–' + mfmt(lastAct) + ' actual, ' + mfmt(est) + ' estimated, later months the plan (faint bars). '
     + (cur ? 'The solid blue bar in ' + mfmt(cur).split(' ')[0] + ' is revenue so far from the daily reports, which can differ slightly from how the P&L counts revenue. ' : '')
     + 'For managed hotels, expenditure includes the management fee. Each chart has its own scale.';
@@ -374,14 +376,18 @@ function renderPL(P, month){
   const units = pl.units.filter(u => u.rev.some(v=>v!=null) || P.some(p=>p.property===u.short));
   const rows = units.map(u => {
     const ser = plSeries(u, pl);
-    const ytd = ser.slice(0, pl.months.length);
+    const ytd = ser.slice(0, pl.estimate_from);
     const yr = d3.sum(ytd, d=>d.rev||0), ye = d3.sum(ytd, d=>d.exp||0);
     const has = ytd.some(d=>d.rev!=null);
     const p = P.find(x=>x.property===u.short);
     const c = cur ? ser.find(d=>d.m===cur) : null;
     const soFar = p ? p.total/1e5 : null, pace = p ? p.forecast/1e5 : null;
+    // the month's plan from the Estimated P&L when there is one, else the P&L's own figure (estimate) for that month
+    const fi = cur ? (pl.f_months||[]).indexOf(cur) : -1;
+    const fe = fi >= 0 && u.f_exp ? u.f_exp[fi] : null;
+    const planExp = fe != null ? fe + (u.model === 'Managed' ? ((u.f_fee||[])[fi]||0) : 0) : (c ? c.exp : null);
     return {u, ser, yr: has?yr:null, ye: has?ye:null, res: has?yr-ye:null, ratio: has&&yr?ye/yr:null, p, c, soFar, pace,
-      planExp: c ? c.exp : null, covered: (c && c.exp && soFar!=null) ? soFar/c.exp : null, gap: (c && c.exp!=null && pace!=null) ? pace - c.exp : null};
+      planExp, covered: (planExp && soFar!=null) ? soFar/planExp : null, gap: (planExp!=null && pace!=null) ? pace - planExp : null};
   }).sort((a,b) => (b.res==null?-1e9:b.res) - (a.res==null?-1e9:a.res));
   rows.forEach(r => {
     const card = el('div','card plcard');
@@ -403,7 +409,7 @@ function renderPL(P, month){
     const ytd = el('div','plytd');
     if (r.yr != null){
       const rr = res(r.res);
-      ytd.appendChild(document.createTextNode('Apr–Oct: revenue ')); ytd.appendChild(el('b',null,fl(r.yr)));
+      ytd.appendChild(document.createTextNode(ytdLbl+': revenue ')); ytd.appendChild(el('b',null,fl(r.yr)));
       ytd.appendChild(document.createTextNode(', expenditure ')); ytd.appendChild(el('b',null,fl(r.ye)));
       ytd.appendChild(document.createTextNode(', ')); ytd.appendChild(el('b',rr.c,rr.t));
       ytd.appendChild(document.createTextNode(' (expenditure '+pct(r.ratio)+' of revenue).'));
